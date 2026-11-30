@@ -199,15 +199,15 @@ if __name__ == "__main__":
 
 ## 3. Ekran Görüntüleri
 
-![Geçersiz menü seçimi](ekran_goruntuleri/test00_gecersiz_secim.png)
+![Geçersiz menü seçimi](ekran_goruntuleri/01_gecersiz_secim.png)
 
 Menüde olmayan "9" ve "a" seçimleri girildiğinde program "Geçersiz seçim" uyarısı verip menüyü tekrar gösteriyor.
 
-![Geçersiz adet ve sipariş ekleme](ekran_goruntuleri/test01_gecersiz_adet.png)
+![Sipariş ekleme](ekran_goruntuleri/02_siparis_ekleme.png)
 
-Sipariş eklerken "abc" ve 0 adet reddediliyor, virgüllü "48,75" fiyat kabul ediliyor ve "2026-1-5" tarihi 2026-01-05 olarak kaydedilip tutar 926.25 TL hesaplanıyor.
+Sipariş eklenirken geçersiz adet girişleri ("abc" ve 0) reddediliyor, virgüllü "48,75" fiyat kabul ediliyor ve "2026-1-5" tarihi 2026-01-05 olarak kaydedilip tutar 926.25 TL hesaplanıyor.
 
-![Sonuçsuz tarih filtresi](ekran_goruntuleri/test02_gecersiz_tarih.png)
+![Tarih filtresi](ekran_goruntuleri/03_filtre.png)
 
 Tüm siparişlerden sonraki bir tarihle (2027-01-01) filtreleme yapıldığında program "Bu tarihten itibaren sipariş yok." mesajını gösteriyor.
 
@@ -243,7 +243,7 @@ Seçim: Bu yüzden sözlüklü sürümü seçtim; atölyede teslim tarihi gibi y
 |---|---|
 | Kullanılan YZ araçları | Claude (claude.ai) – süreç planlama, istemlerin hazırlanması ve çıktıların kontrolü; Claude Code (VS Code) – kodun yazılması, testler ve listeli karşılaştırma sürümü |
 | Kullanma amacı | Fonksiyonların adım adım yazdırılması, girdi kontrollerinin eklenmesi, sözlük ve liste tasarımlarının karşılaştırılması için deney yapılması |
-| Kontrol ve sorumluluk | [ÖDEV BELGESİNDEKİ BEYAN CÜMLESİ BURAYA AYNEN YAZILACAK] |
+| Kontrol ve sorumluluk | Yapay zekâ tarafından üretilen içeriği gözden geçirdiğimi, gerekli düzeltmeleri yaptığımı ve teslim ettiğim çalışmanın doğruluğundan ve akademik dürüstlüğünden sorumlu olduğumu beyan ederim. |
 | Öğrencinin adı-soyadı | Fatih Mehmet Ata |
 | Tarih ve İmza | 30.11.2026 — İmza: |
 
