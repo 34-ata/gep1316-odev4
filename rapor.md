@@ -249,7 +249,7 @@ Seçim: Bu yüzden sözlüklü sürümü seçtim; atölyede teslim tarihi gibi y
 | Kullanma amacı | Fonksiyonların adım adım yazdırılması, girdi kontrollerinin eklenmesi, sözlük ve liste tasarımlarının karşılaştırılması için deney yapılması |
 | Kontrol ve sorumluluk | Yapay zekâ tarafından üretilen içeriği gözden geçirdiğimi, gerekli düzeltmeleri yaptığımı ve teslim ettiğim çalışmanın doğruluğundan ve akademik dürüstlüğünden sorumlu olduğumu beyan ederim. |
 | Öğrencinin adı-soyadı | Fatih Mehmet Ata |
-| Tarih ve İmza | 30.11.2026 — İmza: |
+| Tarih ve İmza | 30.11.2026 – Fatih Mehmet ATA (elektronik ortamda beyan edilmiştir) |
 
 ## 7. Kaynak
 
